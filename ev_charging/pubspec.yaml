@@ -1,0 +1,26 @@
+name: ev_charging
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  go_router: ^14.3.0
+  dio: ^5.7.0
+  flutter_secure_storage: ^9.2.2
+  intl: ^0.19.0
+  google_maps_flutter: ^2.9.0
+  geolocator: ^13.0.0
+  razorpay_flutter: ^1.4.0 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
